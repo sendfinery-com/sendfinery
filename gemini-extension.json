@@ -1,0 +1,1 @@
+{"description":"Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and read email headers. Web, API, MCP.","mcpServers":{"sendfinery":{"httpUrl":"https://api.sendfinery.com/mcp/"}},"name":"sendfinery","version":"1.0.0"}
